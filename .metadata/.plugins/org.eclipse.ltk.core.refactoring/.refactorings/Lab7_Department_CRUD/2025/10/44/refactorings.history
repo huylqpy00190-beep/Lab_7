@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Lab7_Department_CRUD/src/main/webapp/department&apos; to &apos;views&apos;" description="Rename resource &apos;department&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/department" name="views" stamp="1761449364718" updateReferences="true"/>
+</session>

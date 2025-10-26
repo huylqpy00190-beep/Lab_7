@@ -1,0 +1,15 @@
+INDEX VERSION 1.134+D:\java3\SOF20301\Lab_7\.metadata\.plugins\org.eclipse.jdt.core
+2731175718.index
+3448084782.index
+605574710.index
+2048362210.index
+4124243730.index
+4198047873.index
+2224247779.index
+2977022550.index
+2075626555.index
+2688191504.index
+1716179850.index
+3709517501.index
+3703594789.index
+1865797976.index

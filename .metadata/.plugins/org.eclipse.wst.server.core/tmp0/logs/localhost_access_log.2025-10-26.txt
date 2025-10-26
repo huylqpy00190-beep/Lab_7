@@ -1,0 +1,10 @@
+127.0.0.1 - - [26/Oct/2025:10:24:38 +0700] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [26/Oct/2025:10:24:38 +0700] "GET /Lab7_Department_CRUD/department/index.jsp HTTP/1.1" 500 10024
+0:0:0:0:0:0:0:1 - - [26/Oct/2025:10:24:38 +0700] "GET /favicon.ico HTTP/1.1" 404 762
+127.0.0.1 - - [26/Oct/2025:10:28:33 +0700] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [26/Oct/2025:10:28:35 +0700] "GET /Lab7_Department_CRUD/department/index.jsp HTTP/1.1" 200 1123
+0:0:0:0:0:0:0:1 - - [26/Oct/2025:10:28:35 +0700] "GET /favicon.ico HTTP/1.1" 404 762
+127.0.0.1 - - [26/Oct/2025:10:31:36 +0700] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [26/Oct/2025:10:31:38 +0700] "GET /Lab7_Department_CRUD/views/index.jsp HTTP/1.1" 200 1163
+0:0:0:0:0:0:0:1 - - [26/Oct/2025:10:31:38 +0700] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [26/Oct/2025:10:31:51 +0700] "POST /Lab7_Department_CRUD/department;jsessionid=A845A9712420883B93F9349FF6F3843A/create HTTP/1.1" 500 18503
